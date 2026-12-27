@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <!-- Centered inside the 192dp Android 12+ splash icon safe zone -->
+    <group
+        android:scaleX="1.8"
+        android:scaleY="1.8"
+        android:translateX="46.8"
+        android:translateY="46.8">
+        <!-- Rounded forest green emblem tile -->
+        <path
+            android:fillColor="#1F4E3D"
+            android:pathData="M34,20 H74 C81.7,20 88,26.3 88,34 V74 C88,81.7 81.7,88 74,88 H34 C26.3,88 20,81.7 20,74 V34 C20,26.3 26.3,20 34,20 Z" />
+
+        <!-- Subtle depth curve inside badge -->
+        <path
+            android:fillColor="#173D2F"
+            android:pathData="M20,66 C42,58 66,42 88,28 L88,74 C88,81.7 81.7,88 74,88 H34 C26.3,88 20,81.7 20,74 Z" />
+
+        <!-- Main warm ivory folded-corner page -->
+        <path
+            android:fillColor="#FAF8F4"
+            android:pathData="M38.5,29 H61 L74,42 V74.5 C74,77.0 72.0,79 69.5,79 H38.5 C36.0,79 34,77.0 34,74.5 V33.5 C34,31.0 36.0,29 38.5,29 Z" />
+
+        <!-- Folded top-right corner flap -->
+        <path
+            android:fillColor="#CFE3D8"
+            android:pathData="M61,29 L74,42 H64.5 C62.6,42 61,40.4 61,38.5 Z" />
+
+        <!-- Terracotta bookmark ribbon -->
+        <path
+            android:fillColor="#C25A37"
+            android:pathData="M41,29 H47.5 V43.5 L44.25,40.8 L41,43.5 Z" />
+
+        <!-- Ruled editorial ink lines -->
+        <path
+            android:pathData="M41.5,51.5 H62.5"
+            android:strokeColor="#1F4E3D"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.8" />
+        <path
+            android:pathData="M41.5,59.5 H66.5"
+            android:strokeColor="#1F4E3D"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.8" />
+        <path
+            android:pathData="M41.5,67.5 H57.5"
+            android:strokeColor="#7A9488"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.8" />
+    </group>
+</vector>

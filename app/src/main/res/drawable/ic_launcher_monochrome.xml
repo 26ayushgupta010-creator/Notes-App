@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean monochrome outline for Android 13+ themed icons -->
+    <path
+        android:pathData="M38.5,29 H61 L74,42 V74.5 C74,77.0 72.0,79 69.5,79 H38.5 C36.0,79 34,77.0 34,74.5 V33.5 C34,31.0 36.0,29 38.5,29 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:pathData="M61,29 V38.5 C61,40.4 62.6,42 64.5,42 H74"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.0" />
+    <path
+        android:pathData="M41.5,51.5 H62.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.0" />
+    <path
+        android:pathData="M41.5,59.5 H66.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.0" />
+    <path
+        android:pathData="M41.5,67.5 H57.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.0" />
+</vector>
